@@ -1,0 +1,30 @@
+# 运行产物
+outputs/
+*.log
+
+# 原始数据与中间结果不入库（仓库只保留样本与聚合结果）
+data_raw/
+data/*.csv
+!data/sample_videos.csv
+!data/sample_danmaku.csv
+
+# 办公文档原件（仓库只放导出的 PDF）
+*.docx
+*.docx~
+*.pptx
+*.pptx~
+~$*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

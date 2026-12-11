@@ -1,0 +1,5 @@
+pandas>=2.0
+numpy>=1.24
+
+# 仅跑 tests/ 时需要
+pytest>=7.0
